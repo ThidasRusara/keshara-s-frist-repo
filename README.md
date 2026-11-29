@@ -1,8 +1,8 @@
-# 👋 Hey there! I'm keshara sadew
+<img width="1894" height="1022" alt="image" src="https://github.com/user-attachments/assets/70bf21ad-0165-4f92-9850-c32b90e7946e" /># 👋 Hey there! I'm keshara sadew
 
 ### 🚀 Welcome to my very first GitHub repository!
 
-Welcome to **keshara's First Repo** — the beginning of my journey into the world of programming, robotic , software development, and open-source.
+Welcome to **keshara's First Repo** — the beginning of my journey into the world of programming, robotic engineering , software development, and open-source.
 
 This repository is where my coding journey starts. I'm here to learn, experiment, make mistakes, solve problems, and most importantly, keep improving every day.
 
